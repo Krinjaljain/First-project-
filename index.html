@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration</h1>
+        <p>Fill in your details to create your student account.</p>
+
+        <form id="registrationForm">
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" id="mobile" placeholder="Enter 10 digit mobile number" maxlength="10" required>
+
+            <label>Course</label>
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option>BCA</option>
+                <option>B.Tech</option>
+                <option>BBA</option>
+                <option>MCA</option>
+            </select>
+
+            <label>Gender</label>
+            <div class="gender">
+                <input type="radio" name="gender" value="Female" required> Female
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Other"> Other
+                <input type="radio" name="gender" value="Prefer not to say"> Prefer not to say
+            </div>
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter password" required>
+
+            <p class="hint">At least 8 characters, one letter and one number.</p>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <div id="success" class="success">
+            <h2>You are registered!</h2>
+            <p>Your registration has been received.</p>
+
+            <p><b>Email:</b> <span id="showEmail"></span></p>
+            <p><b>Mobile:</b> <span id="showMobile"></span></p>
+            <p><b>Course:</b> <span id="showCourse"></span></p>
+
+            <button onclick="registerAgain()">Register Another Student</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
